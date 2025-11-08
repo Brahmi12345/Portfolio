@@ -1,0 +1,17 @@
+.about{
+    display: flex;
+    padding-left: 100px;
+    padding-right: 100px;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    gap:200px;
+}
+
+.textsection{
+   align-items: right;
+   max-width: 50%;
+   font-size: larger;
+   line-height: 2;
+   text-align: justify;
+}

@@ -1,0 +1,61 @@
+.form{
+    padding-top: 20px;
+   
+}
+.form input, .form textarea{
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    min-width: 500px;
+  
+   
+}
+.container{
+    display: flex;
+    padding-top: 20px;
+    background-color: black;
+    min-height: 100vh;
+    gap:100px;
+    
+}
+
+
+.form button {
+    width: 10%; /* Prevents it from stretching too wide */
+    padding: 10px 20px; /* Adjusts size */
+    font-size: 16px; /* Makes text readable */
+    background-color: #007bff; /* Blue color, change as needed */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    min-width: 100px;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+.form{
+    padding-right: 100px;
+    padding-top: 80px;
+    padding-left: 100px;
+    
+}
+.details{
+    padding-left: 100px;
+    padding-top: 100px;
+}
+
+.form h4{
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+    
+}
+
+
+
